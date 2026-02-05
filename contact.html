@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact｜crepezipper</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="crepezipper">
+                </a>
+            </div>
+
+            <nav class="side-nav">
+                <ul>
+                    <li><a href="menu.html">メニュー</a></li>
+                    <li><a href="news.html">ニュース</a></li>
+                    <li><a href="concept.html">コンセプト</a></li>
+                    <li><a href="company.html">会社概要</a></li>
+                    <li><a href="contact.html">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main">
+            <section class="section">
+                <h2>お問い合わせ</h2>
+
+                <div class="contact-intro">
+                    <p>ご意見・ご要望・お問い合わせがございましたら以下フォームよりお問い合わせ下さい</p>
+
+                    <h3>フォームをご利用いただく際には、下記の事項にご注意ください。</h3>
+                    <ul>
+                        <li>１．ご登録いただいた個人情報は、お問い合わせに対するご返信及び、統計データの作成に使用させていただきます。</li>
+                        <li>２．当社より送信するお客様へのご返信の電子メールは、お問い合せいただいたお客様個人にお答えすることを目的とするものです。</li>
+                        <li>３．上記２により、当社の許可なく電子メールの一部または全体を転用、二次使用及び、当該お客様以外に開示することは、かたくお断りいたします。</li>
+                        <li>４．電子メールでのご返信が不達の場合、または、お問い合わせの内容によっては、電話等でお答えさせていただく場合がございますので、電話での回答を希望されない場合は、その旨を入力欄にご明記いただくようお願いいたします。
+                        </li>
+                        <li>５．回答まで数日いただく場合がございます。なお、ご返事を希望された場合でも、内容によってはお答えできない場合もございますのでご了承願います。</li>
+                        <li>６．また、店舗へのご意見・お問い合わせにつきましては、できる限り店舗名を入力欄にご明記いただくようお願いいたします。</li>
+                    </ul>
+
+                    <p><strong>【店へのご意見・ご要望・お問い合せ】</strong> 内容により、営業責任者又は、店責任者からお答えします。</p>
+                    <p><strong>【上記以外のご意見・ご要望・お問い合せ】</strong> 内容により、担当部署からお答えします。</p>
+                    <p>以上に同意の上、ご入力ください。</p>
+                    <p>※お問い合わせいただいた内容およびご入力いただいた個人情報（お名前、メールアドレス）の取扱いについては、<a
+                            href="privacy.html">プライバシーポリシー</a>をご参照ください。</p>
+                    <p><strong>お名前・メールアドレスが必須項目となります。</strong></p>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="store">ご利用店舗名 <span class="required">※必須</span></label>
+                        <input type="text" id="store" name="store" required>
+                    </div>
+
+                    <div class="form-group">
+                        名前 ※必須
+                        <div class="name-group">
+                            <div class="name-field">
+                                <label for="lastName">性：</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                            <div class="name-field">
+                                <label for="firstName">名：</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastNameKana">フリガナ <span class="required">※必須</span></label>
+                        <div class="name-group">
+                            <div class="name-field">
+                                <label for="lastNameKana">セイ：</label>
+                                <input type="text" id="lastNameKana" name="lastNameKana" required>
+                            </div>
+                            <div class="name-field">
+                                <label for="firstNameKana">メイ：</label>
+                                <input type="text" id="firstNameKana" name="firstNameKana" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">メールアドレス <span class="required">※必須</span></label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="emailConfirm">※確認のためもう一度入力してください</label>
+                        <input type="email" id="emailConfirm" name="emailConfirm" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">ご意見・ご要望・お問い合わせ内容 <span class="required">※必須</span></label>
+                        <textarea id="message" name="message" rows="8" required></textarea>
+                    </div>
+
+                    <h3 class="optional-title">下記は任意項目となります</h3>
+
+                    <div class="form-group">
+                        性別（任意）
+                        <div class="radio-group">
+                            <label><input type="radio" name="gender" value="male"> 男</label>
+                            <label><input type="radio" name="gender" value="female"> 女</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">年齢（任意）</label>
+                        <input type="number" id="age" name="age">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tel">TEL（任意）</label>
+                        <input type="tel" id="tel" name="tel">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="zip1">郵便番号（任意）</label>
+                        <div class="zip-group">
+                            <input type="text" id="zip1" name="zip1" maxlength="3" placeholder="123">
+                            <span>-</span>
+                            <input type="text" id="zip2" name="zip2" maxlength="4" placeholder="4567">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="prefecture">住所（任意）</label>
+                        <div class="address-group">
+                            <label for="prefecture">都道府県：</label>
+                            <select id="prefecture" name="prefecture">
+                                <option value="">選択してください</option>
+                                <option value="北海道">北海道</option>
+                                <option value="青森県">青森県</option>
+                                <option value="岩手県">岩手県</option>
+                                <option value="宮城県">宮城県</option>
+                                <option value="秋田県">秋田県</option>
+                                <option value="山形県">山形県</option>
+                                <option value="福島県">福島県</option>
+                                <option value="茨城県">茨城県</option>
+                                <option value="栃木県">栃木県</option>
+                                <option value="群馬県">群馬県</option>
+                                <option value="埼玉県">埼玉県</option>
+                                <option value="千葉県">千葉県</option>
+                                <option value="東京都">東京都</option>
+                                <option value="神奈川県">神奈川県</option>
+                                <option value="新潟県">新潟県</option>
+                                <option value="富山県">富山県</option>
+                                <option value="石川県">石川県</option>
+                                <option value="福井県">福井県</option>
+                                <option value="山梨県">山梨県</option>
+                                <option value="長野県">長野県</option>
+                                <option value="岐阜県">岐阜県</option>
+                                <option value="静岡県">静岡県</option>
+                                <option value="愛知県">愛知県</option>
+                                <option value="三重県">三重県</option>
+                                <option value="滋賀県">滋賀県</option>
+                                <option value="京都府">京都府</option>
+                                <option value="大阪府">大阪府</option>
+                                <option value="兵庫県">兵庫県</option>
+                                <option value="奈良県">奈良県</option>
+                                <option value="和歌山県">和歌山県</option>
+                                <option value="鳥取県">鳥取県</option>
+                                <option value="島根県">島根県</option>
+                                <option value="岡山県">岡山県</option>
+                                <option value="広島県">広島県</option>
+                                <option value="山口県">山口県</option>
+                                <option value="徳島県">徳島県</option>
+                                <option value="香川県">香川県</option>
+                                <option value="愛媛県">愛媛県</option>
+                                <option value="高知県">高知県</option>
+                                <option value="福岡県">福岡県</option>
+                                <option value="佐賀県">佐賀県</option>
+                                <option value="長崎県">長崎県</option>
+                                <option value="熊本県">熊本県</option>
+                                <option value="大分県">大分県</option>
+                                <option value="宮崎県">宮崎県</option>
+                                <option value="鹿児島県">鹿児島県</option>
+                                <option value="沖縄県">沖縄県</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">市区町村：</label>
+                        <input type="text" id="city" name="city">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">番地、建物名、部屋番号等：</label>
+                        <input type="text" id="address" name="address">
+                    </div>
+
+                    <button type="submit" class="submit-btn">送信する</button>
+                </form>
+            </section>
+        </main>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="crepezipper">
+            </a>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html" class="footer-link">ホーム</a>
+            <a href="menu.html" class="footer-link">メニュー</a>
+            <a href="news.html" class="footer-link">ニュース</a>
+            <a href="concept.html" class="footer-link">コンセプト</a>
+            <a href="company.html" class="footer-link">会社概要</a>
+            <a href="contact.html" class="footer-link">お問い合わせ</a>
+        </div>
+        <div class="footer-links">
+            <a href="privacy.html" class="footer-link">プライバシーポリシー</a>
+            <a href="terms.html" class="footer-link">利用規約</a>
+        </div>
+
+        <p>&copy; Crepe Zipper</p>
+    </footer>
+
+</body>
+
+</html>
